@@ -1,0 +1,33 @@
+{
+	"code": "EGB320",
+	"name": "Engineering Design 3",
+	"prerequisites": [
+		[
+			{
+				"code": "EGB320",
+				"name": "Engineering Design 3",
+				"prerequisites": []
+			},
+			{
+				"code": "EGB320",
+				"name": "Engineering Design 3",
+				"prerequisites": [
+					[
+						{
+							"code": "EGB320",
+							"name": "Engineering Design 3",
+							"prerequisites": []
+						}
+					]
+				]
+			}
+		],
+		[
+			{
+				"code": "EGB320",
+				"name": "Engineering Design 3",
+				"prerequisites": []
+			}
+		]
+	]
+}
